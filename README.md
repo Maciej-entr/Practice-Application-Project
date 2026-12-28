@@ -4,7 +4,7 @@ A Python program that watches a mailbox, and the website that presents it. Made 
 
 ## What is inside
 
-- **Program:** checks a mailbox over IMAP on a schedule, finds messages with `[RED]` in the subject, saves their attachments and moves them to the `OLD-RED` folder. It is packed in `email-monitoring/src/assets/Email-Filtering-Program.zip`, with a description in Polish
+- **Program:** checks a mailbox over IMAP on a schedule, finds messages with `[RED]` in the subject, saves their attachments and copies them to the `OLD-RED` folder. It is packed in `email-monitoring/src/assets/Email-Filtering-Program.zip`, with a description in Polish
 - **Website:** home, licence, contact and download pages in `email-monitoring/src`
 
 ## Run it
